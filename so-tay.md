@@ -231,3 +231,4 @@ Tổng hợp 18 câu hỏi phổ biến nhất từ người tiêu dùng về th
 17	Điểm thưởng SABECO Loyalty có dùng chung cho cả Bia và FEROX không?	Có. Mọi chi tiêu hợp lệ trên toàn bộ danh mục sản phẩm SABECO và FEROX đều được tích điểm chung và có thể dùng kèm 1 mã voucher trên mỗi đơn hàng.	8 & 9
 18	Làm thế nào để tôi nói chuyện trực tiếp với nhân viên hỗ trợ?	Gõ từ khóa "nhân viên" trong khung chat trực tuyến hoặc gọi tổng đài giả định 1900 0000 trong khung giờ từ 8:00 đến 21:00 hằng ngày.	11.1
 19	Phụ nữ đang mang thai hoặc người có vấn đề sức khỏe có uống được FEROX và Bia  SABECO không?	Các sản phẩm có cồn chỉ sử dụng cho người trên 18 tuổi và không dành cho người đang trong giai đoạn thai kỳ. Đối với mọi câu hỏi liên quan đến sức khỏe, bạn vui lòng tham khảo ý kiến bác sĩ trước khi sử dụng.	4.2 &  10.2
+Chỉ dùng thông tin trong SỔ TAY CHÍNH SÁCH KHÁCH HÀNG ở cuối hướng dẫn này
